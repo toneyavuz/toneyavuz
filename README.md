@@ -51,6 +51,7 @@ REST API, OOP, Responsive Web Design, Cross-browser compatibility, **AI integrat
 - Use camelCase for variables, functions, and methods.
 - Use kebab-case for file and directory names.
 - Use UPPERCASE for environment variables.
+
 *everything will be fine*
 
 ## GitHub & Research Activity
