@@ -35,12 +35,6 @@ Bootstrap, Web Components, **Redux Toolkit**, **TanStack Query (React Query)**, 
 **Other**  
 REST API, OOP, Responsive Web Design, Cross-browser compatibility, **AI integrations**
 
-## Coding
-- Use PascalCase for classes.
-- Use camelCase for variables, functions, and methods.
-- Use kebab-case for file and directory names.
-- Use UPPERCASE for environment variables.
-
 ## GitHub & Research Activity
 
 <div align="center">
