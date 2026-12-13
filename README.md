@@ -35,24 +35,11 @@ Bootstrap, Web Components, **Redux Toolkit**, **TanStack Query (React Query)**, 
 **Other**  
 REST API, OOP, Responsive Web Design, Cross-browser compatibility, **AI integrations**
 
-## 🏆 Awards
-- **Horizon Interactive Awards (Gricreative / Deniz Yatırım)**  
-  - Responsive / Mobile Design — **Bronze**  
-  - Bank / Finance — **Silver**  
-  - Project: denizyatirim.com
-
-## 📫 Contact
-- Website: **toneyavuz.com**  
-- Email: **toneyavuz@gmail.com**  
-- Location: **Kadıköy, Istanbul, Turkey**
-
 ## Coding
 - Use PascalCase for classes.
 - Use camelCase for variables, functions, and methods.
 - Use kebab-case for file and directory names.
 - Use UPPERCASE for environment variables.
-
-*everything will be fine*
 
 ## GitHub & Research Activity
 
