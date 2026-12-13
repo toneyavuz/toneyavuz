@@ -31,9 +31,6 @@ React, React Native, Node.js, Docker, AWS, Kubernetes, Webpack, Redux Toolkit, T
 
 I'm open to contract work. I work from Türkiye and can issue invoices. I'm also open to relocation.
 
-## Outside work
-
-I travel, join social events and take courses to learn new skills.
 
 <div align="center">
 
